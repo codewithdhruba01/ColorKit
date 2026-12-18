@@ -117,7 +117,7 @@ This project is licensed under the [MIT License](LICENSE).
    
 ⭐ If you find this project useful, please give it a star!
 
-**Built with ❤️ by [Dhrubaraj Pati](https://codewithdhruba.vercel.app/) for developers**
+**Built with ❤️ by [Dhrubaraj Pati](https://codewithdhruba.in/) for developers**
 
 [Website](https://codewithdhruba.vercel.app/) • [GitHub](https://github.com/codewithdhruba01) • [Twitter](https://x.com/codewithdhruba)
 
